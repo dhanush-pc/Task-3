@@ -1,1 +1,95 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sales Analytics Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <h1>Sales Analytics Dashboard</h1>
+      <p class="subtitle">Retail store · Jan 2024 – Dec 2025 · all amounts in ₹</p>
+    </div>
+    <button id="themeToggle" class="btn btn-ghost" type="button" aria-label="Toggle dark mode">🌙 Dark</button>
+  </header>
+
+  <main class="container">
+    <!-- Filters -->
+    <section class="filters card" aria-label="Filters">
+      <label>Year
+        <select id="filterYear"><option value="All">All</option></select>
+      </label>
+      <label>Region
+        <select id="filterRegion"><option value="All">All</option></select>
+      </label>
+      <label>Category
+        <select id="filterCategory"><option value="All">All</option></select>
+      </label>
+      <label>Channel
+        <select id="filterChannel"><option value="All">All</option></select>
+      </label>
+      <label>Segment
+        <select id="filterSegment"><option value="All">All</option></select>
+      </label>
+      <button id="resetFilters" class="btn" type="button">Reset filters</button>
+    </section>
+
+    <!-- KPI cards -->
+    <section class="kpis" id="kpis" aria-label="Key performance indicators"></section>
+
+    <!-- Charts -->
+    <section class="charts">
+      <article class="card chart-card chart-wide">
+        <h2>Monthly Revenue and Profit</h2>
+        <div class="legend" id="trendLegend"></div>
+        <div class="chart" id="trendChart" role="img" aria-label="Line chart of monthly revenue and profit"></div>
+      </article>
+      <article class="card chart-card">
+        <h2>Revenue by Category</h2>
+        <div class="chart" id="categoryChart" role="img" aria-label="Bar chart of revenue by category"></div>
+      </article>
+      <article class="card chart-card">
+        <h2>Profit by Region</h2>
+        <div class="chart" id="regionChart" role="img" aria-label="Bar chart of profit by region"></div>
+      </article>
+      <article class="card chart-card">
+        <h2>Profit Margin % by Category</h2>
+        <div class="chart" id="marginChart" role="img" aria-label="Bar chart of profit margin by category"></div>
+      </article>
+    </section>
+
+    <!-- Table -->
+    <section class="card table-card">
+      <div class="table-head">
+        <h2>Product Performance</h2>
+        <input id="tableSearch" type="search" placeholder="Search product or category…" aria-label="Search products">
+      </div>
+      <div class="table-wrap">
+        <table id="productTable">
+          <thead>
+            <tr>
+              <th data-key="name">Product</th>
+              <th data-key="category">Category</th>
+              <th data-key="qty" class="num">Units</th>
+              <th data-key="revenue" class="num">Revenue</th>
+              <th data-key="profit" class="num">Profit</th>
+              <th data-key="margin" class="num">Margin</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="table-foot" id="tableFoot"></p>
+    </section>
+  </main>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+
+  <script src="data/data.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

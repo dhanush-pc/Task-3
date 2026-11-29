@@ -1,8 +1,7 @@
 Dashboard Change Request
-Change Request
 Change the primary KPI from Revenue to Profitability
 Reason for Change
-Revenue is growing, but leadership wants to know whether growth is profitable. Discounts and low-margin categories can grow sales while hurting profit.
+**Revenue is growing, but leadership wants to know whether growth is profitable. Discounts and low-margin categories can grow sales while hurting profit.**
 ---
 1. Summary of Changes
 Area	Before (Revenue Focus)	After (Profitability Focus)
@@ -60,11 +59,12 @@ Total Revenue
 Total Orders
 ---
 3. Visual Changes
+
 KPI updates for profitability focus
 Trend chart updated to profit and margin view
 Category, region and product visuals updated to use profit metrics
 ---
-4. Key Insights for Profitability
+**4. Key Insights for Profitability**
 Profit grew 34.3% in 2025.
 Overall margin is 29.2%, only 0.8 pts below target.
 Discounts are the largest margin lever.

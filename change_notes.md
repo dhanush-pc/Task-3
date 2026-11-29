@@ -1,8 +1,8 @@
-Dashboard Change Request
+#Dashboard Change Request
 Item	Details
 Change request	Change the primary KPI from Revenue to Profitability
 Reason for change	Revenue is growing, but leadership wants to know whether growth is profitable. Discounts and low-margin categories can grow sales while hurting profit.
-1. Summary of Changes
+#**1. Summary of Changes**
 Area	Before (revenue focus)	After (profitability focus)
 Page title	Executive Sales Dashboard	Executive Profitability Dashboard
 Primary KPI card	Total Revenue (first, largest)	Total Profit (first, largest, green accent)
@@ -15,7 +15,7 @@ Top products table	Top 5 by Revenue	Top 5 by Profit, Margin column with conditio
 New visual	–	Profit Margin % by Discount Level (shows discount impact)
 Narrative	none	Key Insights text box with 5 profitability findings
 Removed from main page	Total Customers card, Average Order Value card	Still available on the Customer dashboard; not core to profitability
-2. Measure Changes
+#2. Measure Changes
 New Measures (Main Table: OrderItems)
 Gross Sales
 Gross Sales =
@@ -88,7 +88,7 @@ Total Revenue
 Total Orders
 No existing measure was changed, so other reports built on the model keep working.
 
-3. Visual Changes (Detail)
+#**3. Visual Changes made in detail**
 KPI Cards
 Total Profit moved to position 1 and enlarged.
 Profit Margin % shows target gap.
@@ -122,7 +122,8 @@ Margin cell background via Margin Colour.
 
 Key Insights
 New text box to add narrative details.
-4. Key Insights for Profit
+
+#**4. Key Insights for Profit**
 1. Profitable Growth
 Profit grew 34.3% in 2025 (₹21.0L → ₹28.3L), faster than revenue (+31.7%) — growth is profitable.
 
